@@ -171,3 +171,5 @@ Moogy-V8 is an independent project. It is not affiliated with or endorsed by Moo
 
 ## PRESET MAKER 
 https://github.com/SannyGrooves/Moogy-V8-Presetmaker
+## SDK KIT
+https://github.com/SannyGrooves/Moogy-v8-SDK
