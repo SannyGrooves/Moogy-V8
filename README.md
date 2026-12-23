@@ -168,3 +168,6 @@ Known limits in 1.3:
 No license has been chosen yet, so no rights are granted for now. JUCE is available under the AGPLv3 or a commercial JUCE license.
 
 Moogy-V8 is an independent project. It is not affiliated with or endorsed by Moog Music or any other company. VST is a trademark of Steinberg Media Technologies GmbH.
+
+## PRESET MAKER 
+https://github.com/SannyGrooves/Moogy-V8-Presetmaker
