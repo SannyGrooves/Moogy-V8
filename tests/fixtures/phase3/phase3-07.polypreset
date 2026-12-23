@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PolySynthPreset format="1" engine="1">
+  <Parameters>
+    <P id="l1_osc1_wave" value="pulse"/>
+    <P id="l1_osc2_wave" value="saw"/>
+    <P id="l1_osc3_wave" value="pulse"/>
+    <P id="l1_osc1_octave" value="16"/>
+    <P id="l1_osc2_octave" value="4"/>
+    <P id="l1_osc3_octave" value="16"/>
+    <P id="l1_osc1_freq" value="-4.19301319"/>
+    <P id="l1_osc2_freq" value="2.07515192"/>
+    <P id="l1_osc3_freq" value="-5.64921665"/>
+    <P id="l1_osc1_shape" value="100"/>
+    <P id="l1_osc2_shape" value="24.5740471"/>
+    <P id="l1_osc3_shape" value="18.8389454"/>
+    <P id="l1_osc1_width" value="31.2621574"/>
+    <P id="l1_osc2_width" value="46.4120407"/>
+    <P id="l1_osc3_width" value="18.0666847"/>
+    <P id="l1_osc2_sync" value="off"/>
+    <P id="l1_osc3_sync" value="on"/>
+    <P id="l1_osc1_level" value="92.7419357"/>
+    <P id="l1_osc2_level" value="19.1697559"/>
+    <P id="l1_osc3_level" value="0"/>
+    <P id="l1_noise_level" value="42.6731491"/>
+    <P id="l1_mix_drive" value="48.2355995"/>
+    <P id="l1_svf_on" value="on"/>
+    <P id="l1_ladder_on" value="off"/>
+    <P id="l1_svf_mode" value="notch"/>
+    <P id="l1_svf_cutoff" value="280.449463"/>
+    <P id="l1_ladder_cutoff" value="20000"/>
+    <P id="l1_svf_res" value="81.2416153"/>
+    <P id="l1_ladder_res" value="100"/>
+    <P id="l1_svf_keytrack" value="173.725403"/>
+    <P id="l1_ladder_keytrack" value="200"/>
+    <P id="l1_svf_env2" value="89.8575439"/>
+    <P id="l1_ladder_env2" value="19.2673321"/>
+    <P id="l1_filter_routing" value="series"/>
+    <P id="l1_env1_delay" value="0"/>
+    <P id="l1_env1_hold" value="0"/>
+    <P id="l1_env2_delay" value="4.67774391"/>
+    <P id="l1_env2_hold" value="20"/>
+    <P id="l1_env3_delay" value="1.10517955"/>
+    <P id="l1_env3_hold" value="7.71862507"/>
+    <P id="l1_env1_attack" value="0.0136225708"/>
+    <P id="l1_env2_attack" value="6.23678637"/>
+    <P id="l1_env3_attack" value="0.00492626848"/>
+    <P id="l1_env1_decay" value="0.00103886251"/>
+    <P id="l1_env2_decay" value="0.726659954"/>
+    <P id="l1_env3_decay" value="8.49057007"/>
+    <P id="l1_env1_sustain" value="75.6431274"/>
+    <P id="l1_env2_sustain" value="100"/>
+    <P id="l1_env3_sustain" value="18.4251461"/>
+    <P id="l1_env1_release" value="2.63977838"/>
+    <P id="l1_env2_release" value="0.007024928"/>
+    <P id="l1_env3_release" value="0.00100000005"/>
+    <P id="l1_velocity_sens" value="14.1986666"/>
+    <P id="l1_lfo1_wave" value="samplehold"/>
+    <P id="l1_lfo2_wave" value="saw"/>
+    <P id="l1_lfo3_wave" value="square"/>
+    <P id="l1_lfo4_wave" value="samplehold"/>
+    <P id="l1_lfo1_rate" value="24.9627018"/>
+    <P id="l1_lfo2_rate" value="256.668457"/>
+    <P id="l1_lfo3_rate" value="0.0401959419"/>
+    <P id="l1_lfo4_rate" value="1.1239326"/>
+    <P id="l1_lfo1_sync" value="off"/>
+    <P id="l1_lfo2_sync" value="on"/>
+    <P id="l1_lfo3_sync" value="off"/>
+    <P id="l1_lfo4_sync" value="on"/>
+    <P id="l1_lfo1_division" value="4bar"/>
+    <P id="l1_lfo2_division" value="1/4t"/>
+    <P id="l1_lfo3_division" value="1/16d"/>
+    <P id="l1_lfo4_division" value="8bar"/>
+    <P id="l1_voice_mode" value="poly"/>
+    <P id="l1_unison" value="7"/>
+    <P id="l1_detune" value="91.3036118"/>
+    <P id="l1_glide" value="5.27516174"/>
+    <P id="l1_route01_depth" value="70.2772751"/>
+    <P id="l1_route02_depth" value="-92.8061752"/>
+    <P id="l1_route03_depth" value="90.6669769"/>
+    <P id="l1_route04_depth" value="-100"/>
+    <P id="l1_route05_depth" value="-61.2636642"/>
+    <P id="l1_route06_depth" value="90.5936737"/>
+    <P id="l1_route07_depth" value="85.849472"/>
+    <P id="l1_route08_depth" value="21.9451542"/>
+    <P id="l1_route09_depth" value="43.6753883"/>
+    <P id="l1_route10_depth" value="-51.6870956"/>
+    <P id="l1_route11_depth" value="-92.0722656"/>
+    <P id="l1_route12_depth" value="100"/>
+    <P id="l1_route13_depth" value="44.2077522"/>
+    <P id="l1_route14_depth" value="56.2507019"/>
+    <P id="l1_route15_depth" value="-0.0261962414"/>
+    <P id="l1_route16_depth" value="33.5291748"/>
+    <P id="l1_route17_depth" value="-100"/>
+    <P id="l1_route18_depth" value="-50.684021"/>
+    <P id="l1_route19_depth" value="-93.1392059"/>
+    <P id="l1_route20_depth" value="100"/>
+    <P id="l1_route21_depth" value="-91.0699234"/>
+    <P id="l1_route22_depth" value="-65.3965378"/>
+    <P id="l1_route23_depth" value="100"/>
+    <P id="l1_route24_depth" value="-21.9624996"/>
+    <P id="l1_route25_depth" value="-80.3046341"/>
+    <P id="l1_route26_depth" value="-88.0103455"/>
+    <P id="l1_route27_depth" value="-60.6093407"/>
+    <P id="l1_route28_depth" value="-96.5918961"/>
+    <P id="l1_route29_depth" value="-28.7551994"/>
+    <P id="l1_route30_depth" value="-38.6435623"/>
+    <P id="l1_route31_depth" value="100"/>
+    <P id="l1_route32_depth" value="-19.5103817"/>
+    <P id="l1_route33_depth" value="92.4277802"/>
+    <P id="l1_route34_depth" value="81.6349182"/>
+    <P id="l1_route35_depth" value="12.6126289"/>
+    <P id="l1_route36_depth" value="53.2848358"/>
+    <P id="l1_route37_depth" value="-53.8488426"/>
+    <P id="l1_route38_depth" value="-20.9356251"/>
+    <P id="l1_route39_depth" value="-70.0130463"/>
+    <P id="l1_route40_depth" value="62.6519928"/>
+    <P id="l1_route41_depth" value="57.4158669"/>
+    <P id="l1_route42_depth" value="-100"/>
+    <P id="l1_route43_depth" value="-100"/>
+    <P id="l1_route44_depth" value="-82.961853"/>
+    <P id="l1_route45_depth" value="-38.2694168"/>
+    <P id="l1_route46_depth" value="64.3007889"/>
+    <P id="l1_route47_depth" value="-36.5310555"/>
+    <P id="l1_route48_depth" value="26.6157513"/>
+    <P id="l1_route49_depth" value="-51.9620323"/>
+    <P id="l1_route50_depth" value="38.5210152"/>
+    <P id="l1_route51_depth" value="-100"/>
+    <P id="l1_route52_depth" value="-14.9254208"/>
+    <P id="l1_route53_depth" value="-100"/>
+    <P id="l1_route54_depth" value="-88.7275085"/>
+    <P id="l1_route55_depth" value="100"/>
+    <P id="l1_route56_depth" value="100"/>
+    <P id="l1_route57_depth" value="-100"/>
+    <P id="l1_route58_depth" value="-55.5228958"/>
+    <P id="l1_route59_depth" value="-31.6640263"/>
+    <P id="l1_route60_depth" value="-18.7721786"/>
+    <P id="l1_route61_depth" value="98.0424652"/>
+    <P id="l1_route62_depth" value="-13.817853"/>
+    <P id="l1_route63_depth" value="60.0945473"/>
+    <P id="l1_route64_depth" value="-96.479866"/>
+    <P id="global_bend_range" value="3"/>
+  </Parameters>
+  <Routes>
+    <Route layer="1" slot="1" source="velocity" dest="osc2pitch" via="none"/>
+    <Route layer="1" slot="2" source="env1" dest="lfo3rate" via="none"/>
+    <Route layer="1" slot="3" source="lfo2" dest="mixerdrive" via="none"/>
+    <Route layer="1" slot="4" source="channelpressure" dest="osc1level"
+           via="none"/>
+    <Route layer="1" slot="5" source="lfo4" dest="lfo4rate" via="none"/>
+    <Route layer="1" slot="8" source="pitchbend" dest="lfo4rate" via="none"/>
+    <Route layer="1" slot="11" source="key" dest="lfo3rate" via="none"/>
+    <Route layer="1" slot="13" source="lfo1" dest="lfo2rate" via="none"/>
+    <Route layer="1" slot="14" source="env1" dest="noiselevel" via="none"/>
+    <Route layer="1" slot="17" source="modwheel" dest="svfresonance" via="none"/>
+    <Route layer="1" slot="18" source="channelpressure" dest="osc2width"
+           via="env1"/>
+    <Route layer="1" slot="19" source="velocity" dest="lfo1rate" via="none"/>
+    <Route layer="1" slot="21" source="env1" dest="lfo2rate" via="none"/>
+    <Route layer="1" slot="22" source="modwheel" dest="osc2width" via="none"/>
+    <Route layer="1" slot="25" source="pitchbend" dest="osc3level" via="env1"/>
+    <Route layer="1" slot="26" source="pitchbend" dest="svfcutoff" via="none"/>
+    <Route layer="1" slot="29" source="modwheel" dest="ladderresonance"
+           via="none"/>
+    <Route layer="1" slot="30" source="lfo2" dest="osc3pitch" via="none"/>
+    <Route layer="1" slot="31" source="env3" dest="osc3pitch" via="none"/>
+    <Route layer="1" slot="34" source="modwheel" dest="svfcutoff" via="polypressure"/>
+    <Route layer="1" slot="36" source="env2" dest="lfo2rate" via="none"/>
+    <Route layer="1" slot="37" source="modwheel" dest="osc3level" via="none"/>
+    <Route layer="1" slot="38" source="pitchbend" dest="svfresonance" via="none"/>
+    <Route layer="1" slot="41" source="env2" dest="osc3level" via="none"/>
+    <Route layer="1" slot="42" source="lfo3" dest="osc3level" via="none"/>
+    <Route layer="1" slot="45" source="lfo3" dest="osc1shape" via="none"/>
+    <Route layer="1" slot="47" source="polypressure" dest="osc1pitch" via="none"/>
+    <Route layer="1" slot="49" source="modwheel" dest="lfo3rate" via="none"/>
+    <Route layer="1" slot="54" source="lfo3" dest="ladderresonance" via="none"/>
+    <Route layer="1" slot="55" source="env1" dest="svfresonance" via="none"/>
+    <Route layer="1" slot="57" source="env1" dest="laddercutoff" via="none"/>
+    <Route layer="1" slot="58" source="key" dest="osc2pitch" via="none"/>
+    <Route layer="1" slot="59" source="pitchbend" dest="lfo1rate" via="none"/>
+    <Route layer="1" slot="60" source="lfo4" dest="lfo3rate" via="none"/>
+    <Route layer="1" slot="61" source="key" dest="osc2pitch" via="none"/>
+    <Route layer="1" slot="62" source="polypressure" dest="osc2pitch" via="none"/>
+    <Route layer="1" slot="63" source="key" dest="osc2shape" via="none"/>
+    <Route layer="1" slot="64" source="velocity" dest="osc1width" via="pitchbend"/>
+    <Route layer="2" slot="14" source="env1" dest="svfcutoff" via="none"/>
+    <Route layer="2" slot="56" source="channelpressure" dest="lfo1rate"
+           via="none"/>
+    <Route layer="3" slot="20" source="env1" dest="osc1level" via="none"/>
+    <Route layer="3" slot="21" source="channelpressure" dest="osc3level"
+           via="none"/>
+    <Route layer="3" slot="28" source="env1" dest="lfo4rate" via="env2"/>
+  </Routes>
+</PolySynthPreset>

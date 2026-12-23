@@ -1,0 +1,142 @@
+# id|host name|mapping|min|max|default|stored choice names|version hint
+l1_osc1_wave|L1 Osc 1 Wave|steps|0|2|1|triangle;saw;pulse|1
+l1_osc2_wave|L1 Osc 2 Wave|steps|0|2|1|triangle;saw;pulse|1
+l1_osc3_wave|L1 Osc 3 Wave|steps|0|2|1|triangle;saw;pulse|1
+l1_osc1_octave|L1 Osc 1 Octave|steps|0|4|2|32;16;8;4;2|1
+l1_osc2_octave|L1 Osc 2 Octave|steps|0|4|2|32;16;8;4;2|1
+l1_osc3_octave|L1 Osc 3 Octave|steps|0|4|2|32;16;8;4;2|1
+l1_osc1_freq|L1 Osc 1 Frequency|linear|-7|7|0||1
+l1_osc2_freq|L1 Osc 2 Frequency|linear|-7|7|0||1
+l1_osc3_freq|L1 Osc 3 Frequency|linear|-7|7|0||1
+l1_osc1_shape|L1 Osc 1 Shape|linear|0|100|0||1
+l1_osc2_shape|L1 Osc 2 Shape|linear|0|100|0||1
+l1_osc3_shape|L1 Osc 3 Shape|linear|0|100|0||1
+l1_osc1_width|L1 Osc 1 Pulse Width|linear|5|95|50||1
+l1_osc2_width|L1 Osc 2 Pulse Width|linear|5|95|50||1
+l1_osc3_width|L1 Osc 3 Pulse Width|linear|5|95|50||1
+l1_osc2_sync|L1 Osc 2 Sync|steps|0|1|0|off;on|1
+l1_osc3_sync|L1 Osc 3 Sync|steps|0|1|0|off;on|1
+l1_osc1_level|L1 Osc 1 Level|linear|0|100|70||1
+l1_osc2_level|L1 Osc 2 Level|linear|0|100|0||1
+l1_osc3_level|L1 Osc 3 Level|linear|0|100|0||1
+l1_noise_level|L1 Noise Level|linear|0|100|0||1
+l1_mix_drive|L1 Mixer Drive|linear|0|100|0||1
+l1_svf_on|L1 SVF On|steps|0|1|1|off;on|1
+l1_ladder_on|L1 Ladder On|steps|0|1|1|off;on|1
+l1_svf_mode|L1 SVF Mode|steps|0|3|0|lowpass;highpass;bandpass;notch|1
+l1_svf_cutoff|L1 SVF Cutoff|log|20|20000|20000||1
+l1_ladder_cutoff|L1 Ladder Cutoff|log|20|20000|20000||1
+l1_svf_res|L1 SVF Resonance|linear|0|100|0||1
+l1_ladder_res|L1 Ladder Resonance|linear|0|100|0||1
+l1_svf_keytrack|L1 SVF Key Tracking|linear|0|200|0||1
+l1_ladder_keytrack|L1 Ladder Key Tracking|linear|0|200|0||1
+l1_svf_env2|L1 SVF Env 2 Amount|linear|-100|100|0||1
+l1_ladder_env2|L1 Ladder Env 2 Amount|linear|-100|100|0||1
+l1_filter_routing|L1 Filter Routing|steps|0|1|0|series;parallel|1
+l1_env1_delay|L1 Env 1 Delay|cubic|0|20|0||1
+l1_env1_hold|L1 Env 1 Hold|cubic|0|20|0||1
+l1_env2_delay|L1 Env 2 Delay|cubic|0|20|0||1
+l1_env2_hold|L1 Env 2 Hold|cubic|0|20|0||1
+l1_env3_delay|L1 Env 3 Delay|cubic|0|20|0||1
+l1_env3_hold|L1 Env 3 Hold|cubic|0|20|0||1
+l1_env1_attack|L1 Env 1 Attack|log|0.001|20|0.005||1
+l1_env2_attack|L1 Env 2 Attack|log|0.001|20|0.005||1
+l1_env3_attack|L1 Env 3 Attack|log|0.001|20|0.005||1
+l1_env1_decay|L1 Env 1 Decay|log|0.001|20|0.3||1
+l1_env2_decay|L1 Env 2 Decay|log|0.001|20|0.3||1
+l1_env3_decay|L1 Env 3 Decay|log|0.001|20|0.3||1
+l1_env1_sustain|L1 Env 1 Sustain|linear|0|100|70||1
+l1_env2_sustain|L1 Env 2 Sustain|linear|0|100|70||1
+l1_env3_sustain|L1 Env 3 Sustain|linear|0|100|70||1
+l1_env1_release|L1 Env 1 Release|log|0.001|20|0.2||1
+l1_env2_release|L1 Env 2 Release|log|0.001|20|0.2||1
+l1_env3_release|L1 Env 3 Release|log|0.001|20|0.2||1
+l1_velocity_sens|L1 Velocity Sensitivity|linear|0|100|50||1
+l1_lfo1_wave|L1 LFO 1 Wave|steps|0|5|0|sine;triangle;saw;ramp;square;samplehold|1
+l1_lfo2_wave|L1 LFO 2 Wave|steps|0|5|0|sine;triangle;saw;ramp;square;samplehold|1
+l1_lfo3_wave|L1 LFO 3 Wave|steps|0|5|0|sine;triangle;saw;ramp;square;samplehold|1
+l1_lfo4_wave|L1 LFO 4 Wave|steps|0|5|0|sine;triangle;saw;ramp;square;samplehold|1
+l1_lfo1_rate|L1 LFO 1 Rate|log|0.01|1000|2||1
+l1_lfo2_rate|L1 LFO 2 Rate|log|0.01|1000|2||1
+l1_lfo3_rate|L1 LFO 3 Rate|log|0.01|1000|2||1
+l1_lfo4_rate|L1 LFO 4 Rate|log|0.01|1000|2||1
+l1_lfo1_sync|L1 LFO 1 Sync|steps|0|1|0|off;on|1
+l1_lfo2_sync|L1 LFO 2 Sync|steps|0|1|0|off;on|1
+l1_lfo3_sync|L1 LFO 3 Sync|steps|0|1|0|off;on|1
+l1_lfo4_sync|L1 LFO 4 Sync|steps|0|1|0|off;on|1
+l1_lfo1_division|L1 LFO 1 Length|steps|0|19|5|8bar;4bar;2bar;1bar;1/2;1/4;1/8;1/16;1/32;1/64;1/2d;1/4d;1/8d;1/16d;1/32d;1/2t;1/4t;1/8t;1/16t;1/32t|1
+l1_lfo2_division|L1 LFO 2 Length|steps|0|19|5|8bar;4bar;2bar;1bar;1/2;1/4;1/8;1/16;1/32;1/64;1/2d;1/4d;1/8d;1/16d;1/32d;1/2t;1/4t;1/8t;1/16t;1/32t|1
+l1_lfo3_division|L1 LFO 3 Length|steps|0|19|5|8bar;4bar;2bar;1bar;1/2;1/4;1/8;1/16;1/32;1/64;1/2d;1/4d;1/8d;1/16d;1/32d;1/2t;1/4t;1/8t;1/16t;1/32t|1
+l1_lfo4_division|L1 LFO 4 Length|steps|0|19|5|8bar;4bar;2bar;1bar;1/2;1/4;1/8;1/16;1/32;1/64;1/2d;1/4d;1/8d;1/16d;1/32d;1/2t;1/4t;1/8t;1/16t;1/32t|1
+l1_voice_mode|L1 Voice Mode|steps|0|2|0|poly;mono;legato|1
+l1_unison|L1 Unison|steps|1|8|1||1
+l1_detune|L1 Unison Detune|linear|0|100|10||1
+l1_glide|L1 Glide|cubic|0|10|0||1
+l1_route01_depth|L1 Route 01 Depth|linear|-100|100|0||1
+l1_route02_depth|L1 Route 02 Depth|linear|-100|100|0||1
+l1_route03_depth|L1 Route 03 Depth|linear|-100|100|0||1
+l1_route04_depth|L1 Route 04 Depth|linear|-100|100|0||1
+l1_route05_depth|L1 Route 05 Depth|linear|-100|100|0||1
+l1_route06_depth|L1 Route 06 Depth|linear|-100|100|0||1
+l1_route07_depth|L1 Route 07 Depth|linear|-100|100|0||1
+l1_route08_depth|L1 Route 08 Depth|linear|-100|100|0||1
+l1_route09_depth|L1 Route 09 Depth|linear|-100|100|0||1
+l1_route10_depth|L1 Route 10 Depth|linear|-100|100|0||1
+l1_route11_depth|L1 Route 11 Depth|linear|-100|100|0||1
+l1_route12_depth|L1 Route 12 Depth|linear|-100|100|0||1
+l1_route13_depth|L1 Route 13 Depth|linear|-100|100|0||1
+l1_route14_depth|L1 Route 14 Depth|linear|-100|100|0||1
+l1_route15_depth|L1 Route 15 Depth|linear|-100|100|0||1
+l1_route16_depth|L1 Route 16 Depth|linear|-100|100|0||1
+l1_route17_depth|L1 Route 17 Depth|linear|-100|100|0||1
+l1_route18_depth|L1 Route 18 Depth|linear|-100|100|0||1
+l1_route19_depth|L1 Route 19 Depth|linear|-100|100|0||1
+l1_route20_depth|L1 Route 20 Depth|linear|-100|100|0||1
+l1_route21_depth|L1 Route 21 Depth|linear|-100|100|0||1
+l1_route22_depth|L1 Route 22 Depth|linear|-100|100|0||1
+l1_route23_depth|L1 Route 23 Depth|linear|-100|100|0||1
+l1_route24_depth|L1 Route 24 Depth|linear|-100|100|0||1
+l1_route25_depth|L1 Route 25 Depth|linear|-100|100|0||1
+l1_route26_depth|L1 Route 26 Depth|linear|-100|100|0||1
+l1_route27_depth|L1 Route 27 Depth|linear|-100|100|0||1
+l1_route28_depth|L1 Route 28 Depth|linear|-100|100|0||1
+l1_route29_depth|L1 Route 29 Depth|linear|-100|100|0||1
+l1_route30_depth|L1 Route 30 Depth|linear|-100|100|0||1
+l1_route31_depth|L1 Route 31 Depth|linear|-100|100|0||1
+l1_route32_depth|L1 Route 32 Depth|linear|-100|100|0||1
+l1_route33_depth|L1 Route 33 Depth|linear|-100|100|0||1
+l1_route34_depth|L1 Route 34 Depth|linear|-100|100|0||1
+l1_route35_depth|L1 Route 35 Depth|linear|-100|100|0||1
+l1_route36_depth|L1 Route 36 Depth|linear|-100|100|0||1
+l1_route37_depth|L1 Route 37 Depth|linear|-100|100|0||1
+l1_route38_depth|L1 Route 38 Depth|linear|-100|100|0||1
+l1_route39_depth|L1 Route 39 Depth|linear|-100|100|0||1
+l1_route40_depth|L1 Route 40 Depth|linear|-100|100|0||1
+l1_route41_depth|L1 Route 41 Depth|linear|-100|100|0||1
+l1_route42_depth|L1 Route 42 Depth|linear|-100|100|0||1
+l1_route43_depth|L1 Route 43 Depth|linear|-100|100|0||1
+l1_route44_depth|L1 Route 44 Depth|linear|-100|100|0||1
+l1_route45_depth|L1 Route 45 Depth|linear|-100|100|0||1
+l1_route46_depth|L1 Route 46 Depth|linear|-100|100|0||1
+l1_route47_depth|L1 Route 47 Depth|linear|-100|100|0||1
+l1_route48_depth|L1 Route 48 Depth|linear|-100|100|0||1
+l1_route49_depth|L1 Route 49 Depth|linear|-100|100|0||1
+l1_route50_depth|L1 Route 50 Depth|linear|-100|100|0||1
+l1_route51_depth|L1 Route 51 Depth|linear|-100|100|0||1
+l1_route52_depth|L1 Route 52 Depth|linear|-100|100|0||1
+l1_route53_depth|L1 Route 53 Depth|linear|-100|100|0||1
+l1_route54_depth|L1 Route 54 Depth|linear|-100|100|0||1
+l1_route55_depth|L1 Route 55 Depth|linear|-100|100|0||1
+l1_route56_depth|L1 Route 56 Depth|linear|-100|100|0||1
+l1_route57_depth|L1 Route 57 Depth|linear|-100|100|0||1
+l1_route58_depth|L1 Route 58 Depth|linear|-100|100|0||1
+l1_route59_depth|L1 Route 59 Depth|linear|-100|100|0||1
+l1_route60_depth|L1 Route 60 Depth|linear|-100|100|0||1
+l1_route61_depth|L1 Route 61 Depth|linear|-100|100|0||1
+l1_route62_depth|L1 Route 62 Depth|linear|-100|100|0||1
+l1_route63_depth|L1 Route 63 Depth|linear|-100|100|0||1
+l1_route64_depth|L1 Route 64 Depth|linear|-100|100|0||1
+global_bend_range|Pitch Bend Range|steps|0|24|2||1
+global_output_level|Output Level|linear|-60|6|0||1
+global_limiter_ceiling|Limiter Ceiling|linear|-12|-0.1|-1||1
+global_limiter_release|Limiter Release|log|10|500|100||1

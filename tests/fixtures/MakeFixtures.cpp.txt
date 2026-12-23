@@ -1,0 +1,55 @@
+// Built against the delivered Phase 2 package, before any Phase 3 change.
+#include "FixtureRender.h"
+#include <cstdio>
+#include <fstream>
+
+int main (int argc, char** argv)
+{
+    if (argc != 2) return 2;
+    const juce::ScopedJuceInitialiser_GUI gui;
+    const std::string dir = argv[1];
+    testutil::PatchMaker make (20261127);
+    int made = 0, tried = 0;
+    while (made < 20 && tried < 2000)
+    {
+        ++tried;
+        auto data = testutil::randomSession (make, 12);
+        // Every fixture has at least four routes in layer 1.
+        for (int r = 0; r < 4; ++r)
+            data.routes[0][static_cast<std::size_t> (r)] = {
+                static_cast<synth::ModSource> (1 + make.pick (synth::numModSources - 1)),
+                static_cast<synth::ModDest> (1 + make.pick (synth::numModDests - 1)), synth::ModSource::none };
+        data.values[static_cast<std::size_t> (testutil::indexOf ("l1_env1_delay"))] = 0.0f;
+        data.values[static_cast<std::size_t> (testutil::indexOf ("l1_env1_hold"))] = 0.0f;
+
+        testutil::Host first;
+        testutil::load (*first.plugin, data);
+        juce::MemoryBlock saved;
+        first.plugin->getStateInformation (saved);            // as Phase 2 saves it
+
+        testutil::Host host;
+        host.plugin->setStateInformation (saved.getData(), static_cast<int> (saved.getSize()));
+        fixtures::render (host);
+        float peak = 0.0f;
+        for (float v : host.left) peak = std::max (peak, std::abs (v));
+        if (peak < 0.01f) continue;                           // too quiet to prove anything
+
+        testutil::Host again;
+        again.plugin->setStateInformation (saved.getData(), static_cast<int> (saved.getSize()));
+        fixtures::render (again);
+        if (! testutil::sameBits (host.left, again.left) || ! testutil::sameBits (host.right, again.right))
+        { std::printf ("not repeatable\n"); return 1; }
+
+        char name[64];
+        std::snprintf (name, sizeof (name), "%s/phase2-%02d", dir.c_str(), ++made);
+        std::ofstream (std::string (name) + ".session", std::ios::binary)
+            .write (static_cast<const char*> (saved.getData()), static_cast<std::streamsize> (saved.getSize()));
+        const auto xml = session::toXmlText (host.plugin->currentSession()).toStdString();
+        std::ofstream (std::string (name) + ".xml", std::ios::binary) << xml;
+        std::ofstream audio (std::string (name) + ".f32", std::ios::binary);
+        audio.write (reinterpret_cast<const char*> (host.left.data()), static_cast<std::streamsize> (host.left.size() * sizeof (float)));
+        audio.write (reinterpret_cast<const char*> (host.right.data()), static_cast<std::streamsize> (host.right.size() * sizeof (float)));
+        std::printf ("%s peak %.3f routes %d\n", name, peak, first.plugin->routeCount());
+    }
+    return made == 20 ? 0 : 1;
+}
