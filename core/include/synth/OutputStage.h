@@ -28,6 +28,7 @@ public:
     {
         padding = paddingSamples < 0 ? 0 : (paddingSamples > maxPadding ? maxPadding : paddingSamples);
         rampSamples = std::max (1, static_cast<int> (std::lround (rampSeconds * hostRate)));
+        flushFade = std::max (1, static_cast<int> (std::lround (flushFadeSeconds * hostRate)));
         multiband.prepare (hostRate, rampSamples);
         reset();
     }
@@ -46,7 +47,7 @@ public:
 
     // A sound switch has just finished: the old voices are silent. The multiband's band
     // filters and the warmth stage would otherwise ring on for up to 20 ms plus the lookahead
-    // (crashreport B2). While the input stays quiet, the last `flushFadeSamples` of the old
+    // (crashreport B2). While the input stays quiet, the last `flushFade` samples of the old
     // sound's lookahead are faded out and the stage is then cleared, so the output is exact
     // silence by the end of the lookahead. Sound arriving first cancels it: nothing is cut.
     void settleAfterSwitch() noexcept
@@ -93,16 +94,16 @@ public:
                 {
                     flushArmed = false;                 // new sound: let it through untouched
                     if (flushGain.isMoving() || flushGain.value() != 1.0)
-                        flushGain.setTarget (1.0, flushFadeSamples);
+                        flushGain.setTarget (1.0, flushReturnSamples);
                 }
             }
             else
             {
                 const int span = std::max (1, multiband.lookaheadInUse());
-                const int fade = std::min (flushFadeSamples, span);
+                const int fade = std::min (flushFade, span);
                 ++flushQuiet;
-                if (flushQuiet == span - fade + 1)
-                    flushGain.setTarget (0.0, fade);
+                if (flushQuiet > span - fade)
+                    flushGain.snap (flushCurve (static_cast<double> (span - flushQuiet) / fade));
                 if (flushQuiet >= span)
                 {
                     clearNow = true;
@@ -146,11 +147,22 @@ private:
     // settleAfterSwitch(): below -60 dBFS counts as quiet (the downsampler's last
     // samples after the voices stop are smaller than this).
     static constexpr float flushQuietLevel = 1.0e-3f;
-    static constexpr int flushFadeSamples = 32;
+    static constexpr double flushFadeSeconds = 1.0 / 750.0;    // 64 samples at 48 kHz
+    static constexpr int flushReturnSamples = 32;
     static constexpr int flushGraceSamples = 64;       // longer than the downsampler's delay
     Ramp flushGain = unity();
-    int flushQuiet = 0, flushSinceArm = 0;
+    int flushFade = 64, flushQuiet = 0, flushSinceArm = 0;
     bool flushArmed = false;
+
+    // The gain with the share `left` (1 to 0) of the flush fade still to go. The voices' own
+    // fade is still falling to zero here, and a straight ramp on top of it doubles its slope:
+    // a click with one voice. This curve holds back until the sound is nearly gone, so on a
+    // sound that falls in a straight line the slope grows by at most `flushBend`.
+    static double flushCurve (double left) noexcept
+    {
+        return left <= 0.0 ? 0.0 : (1.0 + flushBend) * left / (left + flushBend);
+    }
+    static constexpr double flushBend = 0.2;
 
     static Ramp unity() noexcept { Ramp r; r.snap (1.0); return r; }
 };
